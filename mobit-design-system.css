@@ -206,3 +206,30 @@ html body[data-page] main :is(.uniform-split-hero,.mobit-about-hero) :is(.unifor
 html body[data-page] main .mobit-about-office-caption{position:absolute!important;bottom:0!important;left:0!important;right:0!important;z-index:2!important}
 @media(min-width:1001px){html body[data-page] main :is(.uniform-split-hero,.mobit-about-hero),html body[data-page] main .compact-hero .hero-layout{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,650px)!important;gap:32px!important;align-items:center!important;max-width:1450px!important}}
 @media(max-width:1000px){html body[data-page] main :is(.uniform-split-hero,.mobit-about-hero),html body[data-page] main .compact-hero .hero-layout{grid-template-columns:minmax(0,1fr)!important;gap:20px!important}}
+
+/* December 2026: restrained commercial polish across the five main pages. */
+html body[data-page]{font-family:Inter,Arial,Helvetica,sans-serif;color:#24364b;-webkit-font-smoothing:antialiased}
+html body[data-page] .modern-header{background:#fff!important;border-bottom:1px solid #dbe4ed!important;box-shadow:0 2px 12px #102b4c0a!important}
+html body[data-page] .modern-header .modern-brand b{color:#102b4c!important;letter-spacing:.025em!important}
+html body[data-page] .modern-header .modern-brand small{letter-spacing:.045em!important}
+html body[data-page] .modern-brand .mobit-logo-motion::before,html body[data-page] .modern-brand .mobit-logo-motion::after{display:none!important}
+html body[data-page] .modern-brand .mobit-logo-motion img{animation:none!important;filter:none!important}
+html body[data-page] .modern-nav a{font-weight:700!important}
+html body[data-page] .modern-nav a.active{color:#a92323!important;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
+html body[data-page] main :is(.compact-hero,.uniform-split-hero,.mobit-about-hero){background-color:#102b4c!important}
+html body[data-page] main :is(.compact-hero,.uniform-split-hero,.mobit-about-hero) h1{letter-spacing:-.035em!important}
+html body[data-page] main :is(.tech-card,.product-card,.project-card,.coverage-card,.value-card){border-radius:12px!important;box-shadow:0 3px 14px #102b4c09!important}
+html body[data-page] main :is(.tech-card,.product-card,.project-card) p{line-height:1.6!important}
+html body[data-page] main :is(.btn,.primary,.wa-quote,.reviews-actions a){border-radius:8px!important;min-height:44px}
+html body[data-page] :is(a,button,input,textarea,select):focus-visible{outline:3px solid #1874c5!important;outline-offset:3px}
+html body[data-page] .modern-footer{border-top:1px solid #dbe4ed!important;background:#f3f6fa!important}
+html body[data-page] .modern-footer p{color:#42566c!important}
+html body[data-page] .mobit-floating-wa{box-shadow:0 4px 14px #102b4c24!important}
+html body[data-page="index.html"] main .google-reviews{padding:32px 0!important;background:#f3f6fa!important}
+html body[data-page="index.html"] main .google-reviews .reviews-shell{padding:24px!important;box-shadow:none!important}
+html body[data-page="index.html"] main .mobit-review-cards{display:grid!important;grid-auto-flow:column!important;grid-template-columns:none!important;grid-auto-columns:calc((100% - 24px)/3);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:0;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:#a9bacd #edf2f7}
+html body[data-page="index.html"] main .mobit-review-cards article{scroll-snap-align:start;background:#fff!important;border:1px solid #dbe4ed!important;display:flex;flex-direction:column;min-width:0}
+html body[data-page="index.html"] main .mobit-review-cards article small{margin-top:auto!important;padding-top:12px}
+@media(max-width:850px){html body[data-page="index.html"] main .mobit-review-cards{grid-auto-columns:calc((100% - 12px)/2)}}
+@media(max-width:560px){html body[data-page="index.html"] main .mobit-review-cards{grid-auto-columns:92%}html body[data-page="index.html"] main .google-reviews .reviews-shell{padding:16px!important}}
+@media(prefers-reduced-motion:reduce){html body[data-page] main .hero-flow *,html body[data-page] main .hero-flow::before{animation:none!important;transition:none!important}html{scroll-behavior:auto!important}}
